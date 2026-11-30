@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Research</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+
+
+<style>
+        body { 
+            background-image: url("static/wiggly.jpg");
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        /* Navigation Bar */
+        .navbar {
+            position: absolute;
+            top: 0;
+            z-index: 1000;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: rgba(10, 15, 30, 0.92);
+            backdrop-filter: blur(8px);
+            padding: 14px 36px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+        }
+
+        .nav-brand {
+            color: #ffffff;
+            font-size: 1.15rem;
+            font-weight: 700;
+            text-decoration: none;
+            letter-spacing: 0.5px;
+            padding: 20px
+        }
+
+        .nav-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 24px;
+            align-items: center;
+        }
+
+        .nav-links a {
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 0.95rem;
+            font-weight: 500;
+            padding: 6px 12px;
+            border-radius: 6px;
+            transition: background-color 0.2s, color 0.2s;
+        }
+
+        .nav-links a:hover,
+        .nav-links a.active {
+            background-color: rgba(155, 240, 219, 0.835);
+            color: #ffffff;
+        }
+
+        /* Highlighted external link button in navbar */
+        .nav-links a.log-btn {
+            background-color: rgb(155, 240, 219, 0.835);
+            color: #ffffff;
+            font-weight: 600;
+        }
+
+        .nav-links a.log-btn:hover {
+            background-color: #7dd3fc;
+            color: #0a0f1e;
+        }
+
+        /* Main Research Content Card */
+        .research-box {
+            max-width: 850px;
+            margin: 50px auto;
+            background-color: rgba(10, 15, 30, 0.85);
+            padding: 45px 50px;
+            border-radius: 16px;
+            border: 1px solid rgba(206, 65, 65, 0.15);
+            box-shadow: 0 12px 32px rgba(0, 0, 0, 0.6);
+        }
+
+        h1 {
+            color: #ffffff;
+            font-size: 48px;
+            text-align: center;
+            margin-top: 0;
+            margin-bottom: 28px;
+        }
+
+        .research-box p {
+            color: #f0ffff;
+            text-align: left;
+            font-size: 1.05rem;
+            line-height: 1.75;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="/" class="nav-brand">Cybersecurity & Tech Comm</a>
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="/Research"class=active>Research</a>
+            <a href="/RealWorld">Real World</a>
+            <a href="/StyleSheet">Why This Style?</a>
+            <a href="/Reflection">Reflection</a>
+            <a href="/Bibliography">Bibliography</a>
+            <a href="https://sites.google.com/umn.edu/ariyahdillartofexplaining/home" class="log-btn">Digital Learning Log</a>
+        </div>
+    </nav>
+
+
+<body>
+    <div class="research-box">
+    <h1>Research</h1>
+    <h2 style="color:#ffffff"><em>Super Cool Fancy-Smancy Question</em></h2>
+
+    <p style="color: #ffffff;">Words words words and even more words and just a little bit more words</p>
+    </div>
+</body>
+</html>

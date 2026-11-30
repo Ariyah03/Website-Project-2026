@@ -1,0 +1,61 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    text-align: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 24px 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.activity-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    width: min(100%, 640px);
+    margin: 24px auto 0;
+}
+
+.activity-card:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+    justify-self: center;
+    width: calc(50% - 8px);
+}
+
+.activity-card {
+    background: white;
+    border: 2px solid #35733f;
+    border-radius: 15px;
+    padding: 20px;
+    font-weight: bold;
+    transition: transform 0.2s, background 0.2s;
+    color: #000000;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.activity-card:hover {
+    background: #c0e8c7;
+    transform: translateY(-5px);
+    color: #ffffff;
+}
+
+@media (max-width: 480px) {
+    .activity-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .activity-card:last-child:nth-child(odd) {
+        grid-column: auto;
+        width: auto;
+    }
+}
