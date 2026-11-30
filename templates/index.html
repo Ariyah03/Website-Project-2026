@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Homepage</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+    <style>
+        body { 
+            background-image: url("static/cube.jpg");
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        }
+
+        /* Navigation Bar */
+        .navbar {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: rgba(10, 15, 30, 0.92);
+            backdrop-filter: blur(8px);
+            padding: 14px 36px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+        }
+
+        .nav-brand {
+            color: #ffffff;
+            font-size: 1.15rem;
+            font-weight: 700;
+            text-decoration: none;
+            letter-spacing: 0.5px;
+            padding: 20px
+        }
+
+        .nav-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 24px;
+            align-items: center;
+        }
+
+        .nav-links a {
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 0.95rem;
+            font-weight: 500;
+            padding: 6px 12px;
+            border-radius: 6px;
+            transition: background-color 0.2s, color 0.2s;
+        }
+
+        .nav-links a:hover,
+        .nav-links a.active {
+            background-color: rgba(155, 240, 219, 0.835);
+            color: #ffffff;
+        }
+
+        /* Highlighted external link button in navbar */
+        .nav-links a.log-btn {
+            background-color: rgb(155, 240, 219, 0.835);
+            color: #ffffff;
+            font-weight: 600;
+        }
+
+        .nav-links a.log-btn:hover {
+            background-color: #7dd3fc;
+            color: #0a0f1e;
+        }
+
+        /* Main Research Content Card */
+        .research-box {
+            max-width: 850px;
+            margin: 50px auto;
+            background-color: rgba(10, 15, 30, 0.85);
+            padding: 45px 50px;
+            border-radius: 16px;
+            border: 1px solid rgba(206, 65, 65, 0.15);
+            box-shadow: 0 12px 32px rgba(0, 0, 0, 0.6);
+        }
+
+        h1 {
+            color: #ffffff;
+            font-size: 48px;
+            text-align: center;
+            margin-top: 0;
+            margin-bottom: 28px;
+        }
+
+        .research-box p {
+            color: #f0ffff;
+            text-align: left;
+            font-size: 1.05rem;
+            line-height: 1.75;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="/" class="nav-brand">Cybersecurity & Tech Comm</a>
+        <div class="nav-links">
+            <a href="/" class="active">Home</a>
+            <a href="/Research">Research</a>
+            <a href="/RealWorld">Real World</a>
+            <a href="/StyleSheet">Why This Style?</a>
+            <a href="/Reflection">Reflection</a>
+            <a href="/Bibliography">Bibliography</a>
+            <a href="https://sites.google.com/umn.edu/ariyahdillartofexplaining/home" class="log-btn">Digital Learning Log</a>
+        </div>
+    </nav>
+
+    <div class="research-box">
+        <h1>Homepage</h1>
+        <h2 style="color: #ffffff;"><em>The Overview</em></h2>
+
+        <p>
+            The topic that I will be researching for this project is technology in technical communication. Technology plays a huge role in technical communication and has a variety of forms whether that be the use of websites to communicate information or utilizing Artificial Intelligence to provide service for customers when humans are not available. However, I am most interested in this particular topic because this gives me a chance to connect my major, cybersecurity, to this project, which is what also makes me excited to research this topic. More specifically, I would like to know the rhetoric strategies that are used in real-time security advisories that effectively rebuilds user trust, without threatening technical accountability. To put it simply, when a cyberattack occurs, I would like to know how technical communicators use rhetoric strategies that reassure users during active status page updates. What compels me and what I think will compel others about my topic is how technology is always going to constantly advance and because it will constantly be advancing and be integrated into our daily lives, then there will be more risks of cyberattacks. As a result, technical communicators will increasingly find themselves on the front lines of crisis response, making it essential that the use of clear, transparent language can protect users from panic and fraud.
+        </p>
+
+        <p>
+            Prior to this topic, I understood that the use of technology in the technical communication and writing field is very significant in a variety of ways, such as: sending instruction documents digitally instead of physically, the use of translation, and more. To go into more detail about my research question, I only have knowledge about the basics of cybersecurity, like: the three pillars of cybersecurity and what cybersecurity actually does. For example, instead of thinking about how to prevent an attack, you would think about how to minimize the damage of the attack and how to think like an adversary. There is so much that goes into cybersecurity, but what I would like to explore more is how reassuring are technical communicators when they have to communicate a cyberattack, and what strategies they use in order to be reassuring. Furthermore, I would also like to explore how many times it was actually a cyberattack versus just people messing up. While researching, some keywords that would speed up the process would be: cyberattack, security, advisories, rhetoric, and strategies.
+        </p>
+
+        <p>
+            The voices that would be valuable to be heard for my research would be technical communicators and writers that work in the field of cybersecurity and any person that has fallen victim to a cyberattack, where they could explain how they felt reading the status updates. Furthermore, primary sources would be very beneficial for this research, like using CISA, GitHub, and any in-class readings. I would also prefer to focus on very recent news to see how status updates are communicated in modern day. If I cannot find any reliable resources that are in the preferred time period, then I would rather find news back in 2020. In addition, another resource would be user reactions that would be found in various social media apps, like Reddit. A well known technical communication scholar that is doing research in what I am researching is Christopher J. Morris.
+        </p>
+    </div>
+
+</body>
+</html>
+
+ 
